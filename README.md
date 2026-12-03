@@ -1,6 +1,6 @@
 # LAB 19 · Synthetic Dataset Lab: JSON Schema (Draft 2020-12) Synthesis & Verification
 
-> **Nhóm 1 (cá nhân):** Bùi Lê Công Tuấn (MSSV: `2A202603610`) · Đề tài: **Sinh & kiểm chứng JSON Schema Draft 2020-12** · Model: **Gemini Free API (`gemini-3.5-flash-lite`, ngày dùng `2026-12-03`)** · Tiêu chí chấm: [RUBRIC.md](RUBRIC.md)
+> **Nhóm 1 (cá nhân)** · Đề tài: **Sinh & kiểm chứng JSON Schema Draft 2020-12** · Model: **Gemini Free API (`gemini-3.5-flash-lite`, ngày dùng `2026-12-03`)** · Tiêu chí chấm: [RUBRIC.md](RUBRIC.md)
 > *Ghi chú minh bạch: Có sử dụng AI coding assistant để hỗ trợ dựng khung code, test và tài liệu; toàn bộ logic verifier, bộ ca kiểm thử và số liệu đều được tác giả kiểm tra và chạy xác minh trực tiếp.*
 
 ## 1. Ý tưởng & Thiết kế Environment
