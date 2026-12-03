@@ -1,0 +1,82 @@
+{
+  "config": {
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "temperatures": [
+      1.0
+    ],
+    "json_modes": [
+      false
+    ],
+    "tasks_n": 18,
+    "rollouts_per_task_k": 4
+  },
+  "reverification": {
+    "enabled": true,
+    "mismatches": 0
+  },
+  "overall": {
+    "total_rollouts": 72,
+    "pass_count": 50,
+    "fail_count": 22,
+    "api_errors": 0,
+    "pass_rate_p": 0.6944,
+    "tasks_sft_covered": 17,
+    "tasks_sft_coverage_rate": 0.9444,
+    "tasks_mixed_pass_and_fail": 10,
+    "tasks_mixed_rate_observed": 0.5556,
+    "tasks_mixed_rate_theoretical_iid": 0.7587,
+    "tasks_all_pass": 7,
+    "tasks_all_fail": 1,
+    "sft_unique_schemas": 32,
+    "dpo_unique_pairs": 28
+  },
+  "by_difficulty": {
+    "easy": {
+      "tasks": 6,
+      "rollouts": 24,
+      "pass": 24,
+      "fail": 0,
+      "tasks_sft_covered": 6,
+      "tasks_mixed_dpo": 0,
+      "tasks_all_pass": 6,
+      "tasks_all_fail": 0,
+      "pass_rate": 1.0
+    },
+    "hard": {
+      "tasks": 6,
+      "rollouts": 24,
+      "pass": 15,
+      "fail": 9,
+      "tasks_sft_covered": 6,
+      "tasks_mixed_dpo": 5,
+      "tasks_all_pass": 1,
+      "tasks_all_fail": 0,
+      "pass_rate": 0.625
+    },
+    "medium": {
+      "tasks": 6,
+      "rollouts": 24,
+      "pass": 11,
+      "fail": 13,
+      "tasks_sft_covered": 5,
+      "tasks_mixed_dpo": 5,
+      "tasks_all_pass": 0,
+      "tasks_all_fail": 1,
+      "pass_rate": 0.4583
+    }
+  },
+  "failure_codes": {
+    "INVALID_METASCHEMA": 12,
+    "FALSE_POSITIVE": 9,
+    "UNKNOWN_SCHEMA_KEYWORD": 1
+  },
+  "top_false_positive_rules": {
+    "branch3_forbidden_sibling": 9,
+    "visible_invalid": 8,
+    "branch1_forbidden_sibling": 8,
+    "branch2_forbidden_sibling": 8
+  },
+  "top_false_negative_rules": {}
+}
